@@ -24,4 +24,8 @@ An actual demand, or actual, is a real instance of money being taken from an env
 A fill is the act of putting of money into a particular envelope to meet a demand. If money is short, a fill may only partially meet the demand or, in the case that a demand has a cushion, may meet the demand but without a cushion.
 
 ## Perspective
-The perspective is the point from which the budget is viewed. In general, the perspective is the current day, from which one can: evaluate the current situation (balances in the envelopes, etc.); look backwards in time to report on what happened in the past; and look forwards in time to see what is expected to happen in the future. In principle, it is possible to move the perspective to (hypothetically) evaluate the situation at any point in the future (or past, if that makes sense).
+The perspective is the point from which the budget is viewed. In general, the perspective is the current day, from which one can:
+1 evaluate the current situation (balances in the envelopes, etc.);
+2 look backwards in time to report on what happened in the past;
+3 look forwards in time to see what is expected to happen in the future.
+In principle, it is possible to move the perspective to (hypothetically) evaluate the situation at any point in the future (or past, if that makes sense).
