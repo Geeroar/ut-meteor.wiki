@@ -5,7 +5,7 @@ The envelopes should be ordered by priority, i.e. the top envelope will be fille
     t := date of next income, or end of period
     while income is not empty:
         ds := list of demands until t, ordered by envelopes from top to bottom
-        if t is end of period and ds is empty:
+        if t = end of period and ds is empty:
             fill _balance envelope with remainder of income
             return
         for d in ds:
