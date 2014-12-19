@@ -31,3 +31,4 @@ Clawback fills demands by retrieving money from fills that have already been mad
         try to satisfy ds using fills of d2s
         if ds are satisfied:
             return
+        t := date of income immediately prior to t
