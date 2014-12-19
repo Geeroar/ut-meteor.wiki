@@ -14,8 +14,14 @@ A demand is a request of money from an envelope. It includes both the actual exp
 ### Projected Demands
 A projected demand, or projection, represents an expectation of an amount of money that will be required from a particular envelope at a particular time. The time can be an extended period, for example, a week. In that case, the period begins at the start of the week, and finishes at the end of the week. A projection that is expected to occur on a single date can be viewed as one whose period begins and ends on the same date. The periods of two projections on the same envelope cannot have any dates in common.
 
+#### Cushions
+The amounts of fixed expenses can be predicted with certainty, but irregular expenses can vary. A projection for an irregular expense can be given a cushion to account for the uncertainty. In that case, the regular projection would be the genuinely "expected" or average amount, and the cushion would be an amount in excess of that. In the event of a budget with excess income and no cash flow problems, demands will be filled entirely including the cushions. If there is a shortage, the cushions will be the first things that money will be taken back from. In that way, a large cushion can also be used to account for discretionary expenditure, to be spent only if the money is available.
+
 ### Actual Demands
 An actual demand, or actual, is a real instance of money being taken from an envelope and spent. It can only occur on a specific date, and has a specific amount. If a projected demand exists that "covers" this actual demand, it will be linked with it under the assumption that the actual is a realisation (at least partially) of the initial projection. A projection that "covers" an actual is one whose period starts on or before, and finishes on or after the date of the actual.
+
+## Fills
+A fill is the act of putting of money into a particular envelope to meet a demand. If money is short, a fill may only partially meet the demand or, in the case that a demand has a cushion, may meet the demand but without a cushion.
 
 ## Perspective
 The perspective is the point from which the budget is viewed. In general, the perspective is the current day, from which one can: evaluate the current situation (balances in the envelopes, etc.); look backwards in time to report on what happened in the past; and look forwards in time to see what is expected to happen in the future. In principle, it is possible to move the perspective to (hypothetically) evaluate the situation at any point in the future (or past, if that makes sense).
