@@ -18,7 +18,7 @@ The envelopes should be ordered by priority, i.e. the top envelope will be fille
         t := date of income immediately subsequent to t, or end of period
 
 # Clawback
-Clawback fills demands by retrieving money from fills that have already been made.
+Clawback attempts to satisfy demands by retrieving money from fills that have already been made.
 
     ds := list of outstanding demands for current income period
     if _balance envelope is not empty:
