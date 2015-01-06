@@ -23,8 +23,11 @@ The amounts of fixed expenses can be predicted with certainty, but irregular exp
 ### Actual Demands
 An _actual demand_, or _actual_, is a real instance of money being taken from an envelope and spent. It can only occur on a specific date, and has a specific amount. If a projected demand exists that "covers" this actual demand, it will be linked with it under the assumption that the actual is a realisation (at least partially) of the initial projection. A projection that "covers" an actual is one whose period starts on or before, and finishes on or after the date of the actual.
 
+## Targets
+A _target_ is an amount that is desired to be in an envelope on a specified date, distinct from any other demands on that envelope. For example, if €2000 is needed for spending money for a holiday on 21st June, then a target of that amount, on that date, on the "Holiday" envelope can be used to save for it. A target does not have a range, but only a specific date.
+
 ## Fills
-A _fill_ is the act of putting of money into a particular envelope to meet a demand. If money is short, a fill may only partially meet the demand or, in the case that a demand has a cushion, may meet the demand but without a cushion.
+A _fill_ is the act of putting of money into a particular envelope to meet a demand or target. If money is short, a fill may only partially meet the demand/target or, in the case that a demand has a cushion, may meet the demand but without a cushion.
 
 ## Perspective
 The _perspective_ is the point from which the budget is viewed. In general, the perspective is the current day, from which one can:
